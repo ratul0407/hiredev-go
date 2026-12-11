@@ -1,0 +1,8 @@
+.env
+cookbook.toml
+
+.exe
+.out
+bin/
+tmp/
+tmp/main
